@@ -1,0 +1,8 @@
+{
+  "service_name": "llm-api-gateway",
+  "p50_latency_ms": 12.4,
+  "p90_latency_ms": 45.2,
+  "p99_latency_ms": 89.6,
+  "total_requests": 1250000,
+  "error_rate_percentage": 0.02
+}

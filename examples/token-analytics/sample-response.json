@@ -1,0 +1,10 @@
+{
+  "total_prompt_tokens": 85000000,
+  "total_completion_tokens": 42000000,
+  "active_clients_count": 142,
+  "provider_distribution": {
+    "azure-openai": "52%",
+    "aws-bedrock": "30%",
+    "anthropic": "18%"
+  }
+}

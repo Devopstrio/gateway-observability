@@ -1,0 +1,10 @@
+{
+  "spans": [
+    {
+      "trace_id": "tr-99841",
+      "span_id": "sp-0012",
+      "name": "azure-openai/chat-completion",
+      "duration_ms": 42.5
+    }
+  ]
+}
