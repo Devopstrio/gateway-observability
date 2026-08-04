@@ -1,0 +1,12 @@
+sequenceDiagram
+    participant Gateway as API Gateway Proxy
+    participant Ingestor as OTel Ingestor Engine
+    participant Processor as Span Processor
+    participant Aggregator as Latency Aggregator
+    participant Prom as Prometheus / Grafana
+
+    Gateway->>Ingestor: POST /api/v1/telemetry/ingest (OTLP Spans)
+    Ingestor->>Processor: Parse Trace Attributes & Token Metadata
+    Processor-->>Aggregator: Update Rolling Latency Distribution (p50/p90/p99)
+    Aggregator->>Prom: Expose Prometheus Scrape Metrics (/metrics)
+    Ingestor-->>Gateway: Return Ingestion Ack (batch_processed: OK)

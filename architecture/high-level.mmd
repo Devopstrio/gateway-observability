@@ -1,0 +1,5 @@
+graph TD
+    GatewayNodes["LLM Gateway / Provider Router / Ingress"] --> OTelIngestor["OpenTelemetry Gateway Ingestor"]
+    OTelIngestor --> SpanProcessor["Distributed Span Processor & Token Metadata"]
+    OTelIngestor --> LatencyAggregator["Latency Distribution Aggregator"]
+    LatencyAggregator --> Exporters["Prometheus Scrape Endpoint & Grafana Dashboards"]
