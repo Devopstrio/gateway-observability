@@ -1,0 +1,4 @@
+# Codeowners for gateway-observability
+*         @Devopstrio/telemetry-observability-team
+/src/     @Devopstrio/python-architects
+/terraform/ @Devopstrio/platform-team
